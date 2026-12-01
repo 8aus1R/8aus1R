@@ -1,6 +1,6 @@
 {
   "source": "https://leetcode.cn/u/8aus1rchas1n0cl0ut/",
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "solved": {
     "total": 1646,
     "easy": 616,
@@ -9,12 +9,12 @@
   },
   "acceptance_rate_percent": 77.47,
   "submissions": {
-    "accepted": 3641,
-    "total": 4700
+    "accepted": 3642,
+    "total": 4701
   },
   "community": {
-    "source_date": "2026-11-30",
-    "views": 31085,
+    "source_date": "2026-12-02",
+    "views": 31110,
     "likes": 1372,
     "favorites": 299,
     "views_display": "31.1K",
