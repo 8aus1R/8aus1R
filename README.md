@@ -47,7 +47,7 @@
 
 <!-- GITHUB:START -->
 <a href="https://github.com/8aus1R?tab=overview">
-  <img src="./assets/github-contributions.svg?v=6a21de923c16" width="700" alt="GitHub 原生日历公开可见贡献（2025-12-07至2026-12-11）：227次，活跃44天，最长连续6天，近30天57次；2026-12-12同步。" />
+  <img src="./assets/github-contributions.svg?v=f16e9fca1fd2" width="700" alt="GitHub 原生日历公开可见贡献（2025-12-07至2026-12-12）：227次，活跃44天，最长连续6天，近30天44次；2026-12-12同步。" />
 </a>
 <!-- GITHUB:END -->
 
