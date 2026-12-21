@@ -55,7 +55,7 @@
 
 <!-- LEETCODE:START -->
 <a href="https://leetcode.cn/u/8aus1rchas1n0cl0ut/">
-  <img src="./assets/leetcode-live.svg?v=035743263c9d" width="700" alt="力扣数据面板，2026-12-20同步：1658题，简单615、中等824、困难219；通过率77.52%；阅读32.8K、获赞1.4K、收藏304、声望L4。" />
+  <img src="./assets/leetcode-live.svg?v=5dcbe311e8de" width="700" alt="力扣数据面板，2026-12-21同步：1659题，简单615、中等824、困难220；通过率77.52%；阅读32.8K、获赞1.4K、收藏304、声望L4。" />
 </a>
 
 <p><a href="https://leetcode.cn/u/8aus1rchas1n0cl0ut/"><strong>Guardian &nbsp; · &nbsp; 2555 &nbsp; · &nbsp; Top 0.35%</strong></a></p>
