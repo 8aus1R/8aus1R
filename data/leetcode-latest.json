@@ -1,23 +1,23 @@
 {
   "source": "https://leetcode.cn/u/8aus1rchas1n0cl0ut/",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "solved": {
-    "total": 1660,
+    "total": 1661,
     "easy": 615,
-    "medium": 824,
+    "medium": 825,
     "hard": 221
   },
-  "acceptance_rate_percent": 77.53,
+  "acceptance_rate_percent": 77.52,
   "submissions": {
-    "accepted": 3679,
-    "total": 4745
+    "accepted": 3680,
+    "total": 4747
   },
   "community": {
-    "source_date": "2026-12-24",
-    "views": 32942,
+    "source_date": "2026-12-25",
+    "views": 32980,
     "likes": 1429,
     "favorites": 304,
-    "views_display": "32.9K",
+    "views_display": "33.0K",
     "likes_display": "1.4K",
     "reputation_level": "L4"
   },
